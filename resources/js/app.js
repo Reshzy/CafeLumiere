@@ -74,14 +74,17 @@ function initAnimations() {
     }
     
     gsap.utils.toArray('.fade-in').forEach(element => {
-        gsap.from(element, {
+        gsap.fromTo(element, {
+            opacity: 0,
+            y: 50
+        }, {
+            opacity: 1,
+            y: 0,
             scrollTrigger: {
                 trigger: element,
                 start: 'top 80%',
                 toggleActions: 'play none none none'
             },
-            opacity: 0,
-            y: 50,
             duration: 1,
             ease: 'power3.out'
         });
@@ -108,14 +111,17 @@ function initAnimations() {
     
     const menuItems = document.querySelectorAll('.menu-item');
     menuItems.forEach((item, index) => {
-        gsap.from(item, {
+        gsap.fromTo(item, {
+            opacity: 0,
+            y: 30
+        }, {
+            opacity: 1,
+            y: 0,
             scrollTrigger: {
                 trigger: item,
                 start: 'top 85%',
                 toggleActions: 'play none none none'
             },
-            opacity: 0,
-            y: 30,
             duration: 0.6,
             delay: (index % 3) * 0.1,
             ease: 'power2.out'
@@ -124,14 +130,17 @@ function initAnimations() {
     
     const valueCards = document.querySelectorAll('.value-card');
     valueCards.forEach((card, index) => {
-        gsap.from(card, {
+        gsap.fromTo(card, {
+            opacity: 0,
+            y: 30
+        }, {
+            opacity: 1,
+            y: 0,
             scrollTrigger: {
                 trigger: card,
                 start: 'top 85%',
                 toggleActions: 'play none none none'
             },
-            opacity: 0,
-            y: 30,
             duration: 0.6,
             delay: index * 0.2,
             ease: 'power2.out'
@@ -140,14 +149,17 @@ function initAnimations() {
     
     const teamMembers = document.querySelectorAll('.team-member');
     teamMembers.forEach((member, index) => {
-        gsap.from(member, {
+        gsap.fromTo(member, {
+            opacity: 0,
+            scale: 0.9
+        }, {
+            opacity: 1,
+            scale: 1,
             scrollTrigger: {
                 trigger: member,
                 start: 'top 85%',
                 toggleActions: 'play none none none'
             },
-            opacity: 0,
-            scale: 0.9,
             duration: 0.6,
             delay: index * 0.2,
             ease: 'back.out(1.7)'
@@ -156,14 +168,17 @@ function initAnimations() {
     
     const transportCards = document.querySelectorAll('.transport-card');
     transportCards.forEach((card, index) => {
-        gsap.from(card, {
+        gsap.fromTo(card, {
+            opacity: 0,
+            y: 30
+        }, {
+            opacity: 1,
+            y: 0,
             scrollTrigger: {
                 trigger: card,
                 start: 'top 85%',
                 toggleActions: 'play none none none'
             },
-            opacity: 0,
-            y: 30,
             duration: 0.6,
             delay: index * 0.15,
             ease: 'power2.out'
